@@ -1,0 +1,183 @@
+{
+  "teams": [
+    {
+      "id": "bds",
+      "name": "Team BDS",
+      "logo": "assets/bds.png"
+    },
+    {
+      "id": "dignitas",
+      "name": "Dignitas",
+      "logo": "assets/dignitas.png"
+    },
+    {
+      "id": "falcons",
+      "name": "Team Falcons",
+      "logo": "assets/falcons.png"
+    },
+    {
+      "id": "fut",
+      "name": "FUT Esports",
+      "logo": "assets/fut.png"
+    },
+    {
+      "id": "furia",
+      "name": "FURIA",
+      "logo": "assets/furia.png"
+    },
+    {
+      "id": "gentlemates",
+      "name": "Gentle Mates",
+      "logo": "assets/gentlemates.png"
+    },
+    {
+      "id": "kc",
+      "name": "Karmine Corp",
+      "logo": "assets/kc.png"
+    },
+    {
+      "id": "nrg",
+      "name": "NRG",
+      "logo": "assets/nrg.png"
+    },
+    {
+      "id": "teamsecret",
+      "name": "Team Secret",
+      "logo": "assets/teamsecret.png"
+    },
+    {
+      "id": "vitality",
+      "name": "Team Vitality",
+      "logo": "assets/vitality.png"
+    }
+  ],
+  "featured": [
+    {
+      "title": "THE NEW GEN",
+      "subtitle": "VCT EMEA Split 2",
+      "image": "assets/gentlemates.png"
+    },
+    {
+      "title": "Drop Shop",
+      "subtitle": "New Merch",
+      "image": "assets/bds.png"
+    },
+    {
+      "title": "Highlights",
+      "subtitle": "Weekly Recap",
+      "image": "assets/kc.png"
+    }
+  ],
+  "upcoming": [
+    {
+      "game": "RLCS WORLDS 2025",
+      "date": "9–14 septembre",
+      "time": "LDLC Arena (Lyon)",
+      "left": {
+        "name": "TBD",
+        "logo": "assets/bds.png"
+      },
+      "right": {
+        "name": "TBD",
+        "logo": "assets/vitality.png"
+      },
+      "event": "World Championship • Playoffs 12–14 sept",
+      "platform": "YouTube/Twitch",
+      "stream": "@RLEsports"
+    },
+    {
+      "game": "RLCS 1v1 WORLD CHAMPIONSHIP",
+      "date": "13 septembre",
+      "time": "LDLC Arena",
+      "left": {
+        "name": "Finaliste A",
+        "logo": "assets/kc.png"
+      },
+      "right": {
+        "name": "Finaliste B",
+        "logo": "assets/dignitas.png"
+      },
+      "event": "1v1 Finals • S‑Tier",
+      "platform": "YouTube/Twitch",
+      "stream": "@RLEsports"
+    },
+    {
+      "game": "RLCS 2025 – Last Chance Qualifier",
+      "date": "25 juil – 3 août",
+      "time": "Online",
+      "left": {
+        "name": "EU/NA/MENA…",
+        "logo": "assets/nrg.png"
+      },
+      "right": {
+        "name": "Qualification Worlds",
+        "logo": "assets/teamsecret.png"
+      },
+      "event": "Dernière chance pour Worlds",
+      "platform": "start.gg",
+      "stream": ""
+    }
+  ],
+  "videos": [
+    {
+      "title": "2 SEMAINES dans la peau de joueurs VALORANT (on y était presque…)",
+      "date": "29/07/2025",
+      "thumb": "assets/gentlemates.png",
+      "duration": "48:34"
+    },
+    {
+      "title": "La NOUVELLE équipe Mates",
+      "date": "12/07/2025",
+      "thumb": "assets/vitality.png",
+      "duration": ""
+    }
+  ],
+  "shop": [
+    {
+      "title": "Maillot 2025",
+      "image": "assets/gentlemates.png"
+    },
+    {
+      "title": "Écran TCL",
+      "image": "assets/kc.png"
+    }
+  ],
+  "winners": [
+    {
+      "year": "2016",
+      "team": "iBUYPOWER Cosmic"
+    },
+    {
+      "year": "2017",
+      "team": "Northern Gaming"
+    },
+    {
+      "year": "2018",
+      "team": "Dignitas"
+    },
+    {
+      "year": "2019",
+      "team": "Renault Vitality"
+    },
+    {
+      "year": "2020",
+      "team": "—"
+    },
+    {
+      "year": "2021",
+      "team": "—"
+    },
+    {
+      "year": "2022",
+      "team": "—"
+    },
+    {
+      "year": "2023",
+      "team": "Team Vitality"
+    },
+    {
+      "year": "2024",
+      "team": "Team BDS"
+    }
+  ]
+}
